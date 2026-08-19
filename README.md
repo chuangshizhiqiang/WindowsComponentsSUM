@@ -1,5 +1,7 @@
+
+
 # WindowsComponentsSUM
-A collection of Windows Components(Mostly is ntoskrnl.exe)
+A collection of Windows Components(mostly ntoskrnl.exe)
 
 
 
